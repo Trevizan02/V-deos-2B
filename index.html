@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Festival do vídeo-minuto do 2º ano B - Colégio Estadual Souza Naves</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #60a5fa;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, Arial, sans-serif;
+      background: radial-gradient(1200px 600px at 20% 0%, #111827 20%, #0b1224 60%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    header {
+      padding: 32px 16px 8px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-weight: 800;
+      font-size: clamp(22px, 4vw, 32px);
+    }
+    .subtitle {
+      margin: 0 auto;
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .grid {
+      width: min(1200px, 92vw);
+      margin: 28px auto 60px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 18px;
+    }
+    .video-card {
+      background: linear-gradient(180deg, #0b1324 0%, #0a0f1e 70%);
+      border: 1px solid rgba(255,255,255,.06);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .video-media {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #000;
+    }
+    .video-media iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .video-body {
+      padding: 14px 14px 16px;
+      display: grid;
+      gap: 8px;
+    }
+    .video-title {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+    .actions {
+      margin-top: 6px;
+      display: flex;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 12px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: .9rem;
+      border: 1px solid rgba(255,255,255,.08);
+      transition: all .2s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: rgba(96,165,250,.12); color: #cfe6ff; }
+    .btn-yt { background: rgba(239,68,68,.12); color: #ffd5d5; }
+    footer {
+      color: var(--muted);
+      text-align: center;
+      padding: 36px 16px 48px;
+      font-size: .9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Festival do vídeo-minuto<br>2º ano B - Colégio Estadual Souza Naves</h1>
+    <p class="subtitle">
+      O <strong>vídeo-minuto</strong> é uma produção audiovisual curta, com até 60 segundos, que desafia os estudantes a
+      desenvolverem sua criatividade e capacidade de síntese em um formato dinâmico e impactante.
+    </p>
+  </header>
+
+  <main class="grid">
+    <!-- Video 1 -->
+    <article class="video-card">
+      <div class="video-media">
+        <iframe src="https://www.youtube-nocookie.com/embed/_3qAp5MO4vo" allowfullscreen></iframe>
+      </div>
+      <div class="video-body">
+        <div class="video-title">Vídeo 1</div>
+        <div class="actions">
+          <a class="btn btn-yt" href="https://youtu.be/_3qAp5MO4vo" target="_blank">Abrir no YouTube</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Video 2 -->
+    <article class="video-card">
+      <div class="video-media">
+        <iframe src="https://www.youtube-nocookie.com/embed/rDiWK4w5kMM" allowfullscreen></iframe>
+      </div>
+      <div class="video-body">
+        <div class="video-title">Vídeo 2</div>
+        <div class="actions">
+          <a class="btn btn-yt" href="https://youtu.be/rDiWK4w5kMM" target="_blank">Abrir no YouTube</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Video 3 -->
+    <article class="video-card">
+      <div class="video-media">
+        <iframe src="https://www.youtube-nocookie.com/embed/LRu6BTYIDNk" allowfullscreen></iframe>
+      </div>
+      <div class="video-body">
+        <div class="video-title">Vídeo 3</div>
+        <div class="actions">
+          <a class="btn btn-yt" href="https://youtu.be/LRu6BTYIDNk" target="_blank">Abrir no YouTube</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Video 4 -->
+    <article class="video-card">
+      <div class="video-media">
+        <iframe src="https://www.youtube-nocookie.com/embed/Hcuv0h66aBg" allowfullscreen></iframe>
+      </div>
+      <div class="video-body">
+        <div class="video-title">Vídeo 4</div>
+        <div class="actions">
+          <a class="btn btn-yt" href="https://youtu.be/Hcuv0h66aBg" target="_blank">Abrir no YouTube</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Video 5 (shorts) -->
+    <article class="video-card">
+      <div class="video-media">
+        <iframe src="https://www.youtube-nocookie.com/embed/uw1KzM0qs38" allowfullscreen></iframe>
+      </div>
+      <div class="video-body">
+        <div class="video-title">Vídeo 5</div>
+        <div class="actions">
+          <a class="btn btn-yt" href="https://youtube.com/shorts/uw1KzM0qs38" target="_blank">Abrir no YouTube</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Video 6 (shorts) -->
+    <article class="video-card">
+      <div class="video-media">
+        <iframe src="https://www.youtube-nocookie.com/embed/OiddH92Hv9o" allowfullscreen></iframe>
+      </div>
+      <div class="video-body">
+        <div class="video-title">Vídeo 6</div>
+        <div class="actions">
+          <a class="btn btn-yt" href="https://youtube.com/shorts/OiddH92Hv9o" target="_blank">Abrir no YouTube</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Video 7 (shorts) -->
+    <article class="video-card">
+      <div class="video-media">
+        <iframe src="https://www.youtube-nocookie.com/embed/JxU98KW8QY4" allowfullscreen></iframe>
+      </div>
+      <div class="video-body">
+        <div class="video-title">Vídeo 7</div>
+        <div class="actions">
+          <a class="btn btn-yt" href="https://youtube.com/shorts/JxU98KW8QY4" target="_blank">Abrir no YouTube</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Video 8 (YouTube Education) -->
+    <article class="video-card">
+      <div class="video-media">
+        <iframe src="https://www.youtube.com/embed/6Jmh82iy8lc" allowfullscreen></iframe>
+      </div>
+      <div class="video-body">
+        <div class="video-title">Vídeo 8</div>
+        <div class="actions">
+          <a class="btn btn-yt" href="https://www.youtubeeducation.com/watch?v=6Jmh82iy8lc" target="_blank">Abrir no YouTube</a>
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <footer>
+    Festival do vídeo-minuto – 2º ano B | Colégio Estadual Souza Naves
+  </footer>
+</body>
+</html>
